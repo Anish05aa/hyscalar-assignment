@@ -1,0 +1,161 @@
+/* ========== RESET ========== */
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* ========== LOGIN PAGE ========== */
+.login-page {
+  display: flex;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+.login-container {
+  width: 420px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.login-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ========== DASHBOARD CONTAINER ========== */
+.dashboard-page .container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* ========== TOP SECTION ========== */
+.top-section {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+/* Leave Balance Card */
+.balance-card {
+  width: 300px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.balance-card p {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+/* Apply Leave Form */
+.apply-card {
+  width: 360px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.apply-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ========== FORM ========== */
+form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 10px;
+  background: #2e7d32; /* green */
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #1b5e20;
+}
+
+/* ========== TABLES ========== */
+.section-title {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+table thead {
+  background: #2e7d32;
+  color: #fff;
+}
+
+table th,
+table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+table tbody tr:nth-child(even) {
+  background: #f5f5f5;
+}
+
+/* ========== STATUS COLORS ========== */
+.status-approved {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.status-rejected {
+  color: #c62828;
+  font-weight: bold;
+}
+
+.status-pending {
+  color: #ef6c00;
+  font-weight: bold;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 900px) {
+  .top-section {
+    flex-direction: column;
+  }
+
+  .balance-card,
+  .apply-card {
+    width: 100%;
+  }
+}

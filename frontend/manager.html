@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Manager Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.css" rel="stylesheet">
+
+</head>
+
+<body class="dashboard-page">
+
+    <div class="container manager-page">
+        <h2>Pending Leave Requests</h2>
+
+        <table border="1" width="100%" id="pendingTable">
+            <thead>
+                <tr>
+                    <th>Employee</th>
+                    <th>Email</th>
+                    <th>Type</th>
+                    <th>Start</th>
+                    <th>End</th>
+                    <th>Reason</th>
+                    <th>Balance</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <h2 class="section-title">Leave Calendar</h2>
+        <div id="calendar"></div>
+    </div>
+
+
+    <script src="js/auth.js"></script>
+    <script src="js/manager.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js"></script>
+    <script src="js/manager.calendar.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="dashboard-page">
+
+    <div class="container employee-page">
+
+        <div class="top-section">
+
+            <div class="balance-card">
+                <p>Vacation Leave: <strong id="vacationCount">0</strong></p>
+                <p>Sick Leave: <strong id="sickCount">0</strong></p>
+                <p>Casual Leave: <strong id="casualCount">0</strong></p>
+                <p>Total Remaining: <strong id="totalCount">0</strong></p>
+            </div>
+
+            <div class="apply-card">
+                <h2>Apply Leave</h2>
+
+                <form id="leaveForm">
+                    <label>Leave Type</label>
+                    <select id="leaveType" required>
+                        <option value="">Select</option>
+                        <option value="vacation">Vacation</option>
+                        <option value="sick">Sick</option>
+                        <option value="casual">Casual</option>
+                    </select>
+
+                    <label>Start Date</label>
+                    <input type="date" id="startDate" required />
+
+                    <label>End Date</label>
+                    <input type="date" id="endDate" required />
+
+                    <label>Reason</label>
+                    <input type="text" id="reason" required />
+
+                    <button type="submit">Apply</button>
+                </form>
+            </div>
+
+        </div>
+
+        <h2 class="section-title">My Leaves</h2>
+
+        <table id="leaveTable">
+            <thead>
+                <tr>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Reason</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+    </div>
+
+
+
+    <script src="js/auth.js"></script>
+    <script src="js/employee.leaveBalance.js"></script>
+    <script src="js/employee.dashboard.js"></script>
+    <script src="js/employee.applyLeave.js"></script>
+
+
+
+
+
+</body>
+
+</html>
